@@ -1,0 +1,23 @@
+header{ 
+    background-color: red;
+    height: 250px;
+}
+nav li{
+    display: inline;
+    font-size: 30px ;}
+    li{
+        margin: 10px;
+        padding-left: 
+    }
+    img{
+        width: 300px;
+    }
+    ul{
+        padding-left: 800px;
+    }
+    main{
+        background-color: yellow;
+    }
+    footer{
+        background-color: green;
+    }
